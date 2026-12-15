@@ -37,9 +37,11 @@ If you don't already have a Github account, create one: https://help.github.com/
 1. Select "My personal account" so you can maintain control over the Organization
 
 #### Invite members
-*Note: students can join the organization when they accept the first assignment*
 1. Students will create accounts and send you their github usernames
-1. Invite them to the organization (from the "People" tab)
+1. Make a roster CSV file with a header line and the Github username in the first column (see [`roster_example.csv`](scripts/roster_example.csv))
+1. After creating the teams (below), run [`add_students.sh`](scripts/add_students.sh) to add each student to the student team. Students who are not yet in the organization get an email invitation to join it.
+    * `./add_students.sh UW-GDA wYYYY_students roster.csv`
+    * The script prints "pending" for each student who hasn't accepted the invitation yet. Run it again to check.
 
 ### Settings
 1. Base permissions -> None
@@ -59,14 +61,15 @@ These will have different priveleges, and can be selectively assigned to repos i
   * admin team with role "Maintain"
   * student team with role "Read"
 
-## Github Classroom
-1. Create new classroom (big green button)
-1. Select your Github Organization
-1. Give the classroom a descriptive name with year "Geospatial Data Analysis WYYYY"
-1. Invite TAs (need to add as owner of Github Organization)
-1. Send invitation to students to join
-1. Skip integration with LMS (Canvas is listed, but UW-IT has not connected)
-1. Upload list of student names, email or github usernames 
+## Assignment scripts (replacing Github Classroom)
+GitHub Classroom shut down on August 28, 2026. The course used it to add students to the organization, create a private repo per student for each assignment, and open a feedback pull request in each repo. The scripts in [`scripts/`](https://github.com/UW-GDA/GDA_Wi26_jupyterbook/tree/main/book/resources/instructors/scripts) do the same:
+* [`add_students.sh`](scripts/add_students.sh): adds the students on the roster to the student team, inviting them to the organization if needed
+* [`create_assignment_repos.sh`](scripts/create_assignment_repos.sh): creates each student's repo for an assignment, with the feedback branch and pull request (see [Weekly Workflow](instructor_weekly_workflow.md))
+
+Setup:
+1. Install the GitHub CLI (https://cli.github.com) and run `gh auth login` with an account that is an owner of the Github Organization
+1. TAs who run the scripts also need to be owners of the Github Organization
+1. Keep the roster CSV file out of public repos, since it pairs student names with Github usernames
 
 ## Jupyterhub
 See Initial Setup section in general [Jupyter Notes](../jupyter.md)

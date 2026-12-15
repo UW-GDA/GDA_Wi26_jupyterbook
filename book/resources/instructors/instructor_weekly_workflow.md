@@ -22,22 +22,14 @@
 1. Add the student notebook(s), sample data, and any other relevant files
     1. git add, commit, push
 1. Optional: update README.md with relevant instructions
-1. On Github, create a new feedback branch
-    * *Note as of March 2020, Github Classroom now has an option to do this when creating assignment*
 
-## Prepare Github Classroom assignment:
-**Note: Some time in January 2024, Github will change how classroom assignments work. Check the blog post [here](https://github.blog/changelog/2023-12-08-upcoming-changes-to-assignment-repositories-and-starter-code-in-github-classroom/). Stay tuned for notes on our new workflow.**
-1. Go to https://classroom.github.com/classrooms/ and select the appropriate class
-1. New Individual Assignment
-1. Provide a name that is consistent with above: 02_Python_Core_Packages
-1. Private (otherwise, students can see each other's answers before deadline)
-1. Add starter code
-    * Copy/paste the starter code repo name "02_Python_Core_Packages", then select
-    * Select "Import starter code using source importer" (haven't tried template option)
-1. Don't select deadline (set this on Canvas)
-1. Don't Grant admin repo access
-1. Check "Enable feedback pull requests"
-    * This will create `feedback` branch and automatically open a PR that can be used to comment on their submitted files
+## Create the student assignment repositories
+GitHub Classroom shut down on August 28, 2026. The script [`create_assignment_repos.sh`](scripts/create_assignment_repos.sh) does what Classroom did for this course. It needs the GitHub CLI (`gh`), signed in as an organization owner, and the roster CSV file described in [Initial Setup](instructor_initial_setup.md).
+1. Run the script with the starter code repo name:
+    * `INSTRUCTOR_TEAM=wYYYY_instructors ./create_assignment_repos.sh UW-GDA 02_Python_Core_Packages roster.csv`
+1. For each student, this creates a private repo `02_Python_Core_Packages-username` from the template and gives the student write access (not admin). Students who have not joined the organization yet get an email invitation to the repo instead, so run `add_students.sh` first.
+1. It also creates a `feedback` branch at the starter code commit and opens a pull request named "Feedback" from the default branch into `feedback`. The pull request shows everything the student changes, and ReviewNB uses it for review.
+1. Students who already have a repo for the assignment are skipped, so you can run the script again when students are added to the roster
 
 ## Create Canvas assignment
 #### First Week
@@ -46,19 +38,19 @@
 * Due: midnight on the following Friday
 * Points: 20
 * More Options:
-> Accept the github assignment here: [insert assignment invitation url]. When completed, submit the url to your repo here on canvas.
+> Your assignment repo is https://github.com/UW-GDA/02_Python_Core_Packages-USERNAME, where USERNAME is your Github username. When completed, submit the url to your repo here on canvas.
     * Submission Type: Online, Website URL
 * Save and Publish
 
 #### Subsequent Weeks
 * Duplicate previous assignment
     * Update Name
-    * Update Assignment url
+    * Update the assignment repo url
     * Update Due Date
 
 ## Post to Slack
 * Create new channel: 02_Python_Core_Packages
-* Post link to Github Classroom assignment
+* Post the assignment repo url (https://github.com/UW-GDA/02_Python_Core_Packages-USERNAME)
 * Post link to Canvas assignment for submission
 
 #### Optional: Updating assignment repo
@@ -71,10 +63,8 @@
 ## Teach it!
 During class:  
 * Open slack channel
-* Follow Github Classroom Assignment link
-* Click "Accept this assignment"
 * Open terminal on Jupyterhub, cd to `~/labs` subdirectory
-* `git clone [assignment_url]`
+* `git clone` the starter code repo (or your own assignment repo, if you added yourself to the roster)
 * From file browser, open the relevant notebook(s)
 * Work through interactive examples
 * Optional: preserve interactive demo
@@ -90,7 +80,7 @@ During class:
     * If not, send message on Slack
 
 ### Github
-** Note: This is no longer necessary if using the Github Classroom "Enable feedback pull requests" option **
+** Note: `create_assignment_repos.sh` creates the feedback branch and pull request. These steps are only needed for a repo that doesn't have them. **
 * Github Pull Request workflow:
     * If feedback branch does not exist:
         * Click on "commits" header
