@@ -1,7 +1,7 @@
 # Resources for Instructors
 
 ## [Initial Setup](instructor_initial_setup.md)
-Notes and step-by-step instructions on how to set up various tools used for this course: Slack, Github Organization, Github Classroom, Jupyter, ReviewNB
+Notes and step-by-step instructions on how to set up various tools used for this course: Slack, Github Organization, assignment scripts (replacing Github Classroom), Jupyter, ReviewNB
 
 ## [Weekly Workflow](instructor_weekly_workflow.md)
 Notes and step-by-step instructions on how to prepare, distribute, and review assignments

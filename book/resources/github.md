@@ -1,4 +1,4 @@
-# Github and Github Classroom Notes
+# Github Notes
 UW Geospatial Data Analysis  
 CEE467/CEWA567  
 David Shean  
@@ -89,7 +89,7 @@ On the course Jupyterhub, open a new Terminal and run the following from your ho
 
 This will create a new directory `/home/jovyan/jupyterbook` and download all of the latest course material. From the File Browser, you can navigate to `jupyterbook/book/modules/` and then open the notebooks for the lecture/demo to follow along interactively running the same commands.
 
-Note that there is also a copy of the exercises notebooks in each of these module subdirectories. Please don't use them! Work on the exercises notebooks from the Github Classroom assignment repository that you cloned.
+Note that there is also a copy of the exercises notebooks in each of these module subdirectories. Please don't use them! Work on the exercises notebooks from your assignment repository that you cloned.
 
 ### Pulling latest version of the Jupyterbook
 The content of the book will be updated throughout the quarter, including the interactive demo notebooks. To pull the latest versions to your cloned repo on the Jupyterhub:
@@ -145,12 +145,5 @@ Settings -> Options (left menu) -> Danger Zone -> Make public
 
 To check public visibility, you can always sign out of Github and navigate the GDA org https://github.com/UW-GDA/ to see the public repos.
 
-## Github Classroom Notes
-See the instructor resources on the weekly Github Classroom workflow for assignment distribution.
-
-### Issues accepting assignments
-In both 2019 and 2020, during one week, the students went to accept their assignment, and the progress bar froze. Worked for a few students, then majority of class can't get the assignment. Panic ensues.
-Can make starter code visible to the student team, then show them how to Fork
-In dire circumstances, just post the notebook on Slack channel
-A good teaching moment.
-The issue resolves itself within ~24 hours, students can use their fork or clone the assignment repo, then copy working notebook
+## Assignment Repositories
+Github Classroom shut down on August 28, 2026. Assignment repos are now created with scripts; see the instructor resources on the weekly workflow for assignment distribution.

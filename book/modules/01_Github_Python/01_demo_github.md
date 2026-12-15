@@ -8,7 +8,7 @@ David Shean, Eric Gagliano, Quinn Brencher
 - Make sure you know where to find everything so you can stay on top of your assignments! 
 - Log into the class Jupyterhub and start your server (link pinned to the `#general` channel on slack!)
     - If you're not able to log on, please let us know ASAP
-- Make sure to accept the Github classroom starter assignment (link pinned to `#general` on slack)
+- Make sure to accept the invitation to the UW-GDA Github organization (sent by email after you send us your Github username)
 
 
 ## Jupyterhub overview

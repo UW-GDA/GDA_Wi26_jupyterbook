@@ -19,6 +19,7 @@ This work-in-progress list contains a short list of thoughts and tips on various
 ## Github classroom
 * Simplifies assignment distribution
 * Handles forking behind the scenes, enables simple single-user git/github workflow
+* Shut down on August 28, 2026. The scripts in [`scripts/`](https://github.com/UW-GDA/GDA_Wi26_jupyterbook/tree/main/book/resources/instructors/scripts) replace it (see [Initial Setup](instructor_initial_setup.md)).
 
 ## Jupyterhub
 * Centralized, indentical environment
