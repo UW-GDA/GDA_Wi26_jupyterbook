@@ -13,13 +13,13 @@ Please take some time to review the following material (especially if you have l
 
 ## Raster operations
 * Reprojection
-  * [rioxarray](https://corteva.github.io/rioxarray/stable/examples/reproject.html)
-    * [reproject_match](https://corteva.github.io/rioxarray/stable/examples/reproject_match.html)
+  * [rioxarray](https://vylor.github.io/rioxarray/stable/examples/reproject.html)
+    * [reproject_match](https://vylor.github.io/rioxarray/stable/examples/reproject_match.html)
   * [rasterio](https://rasterio.readthedocs.io/en/latest/topics/reproject.html)
   * [GDAL](https://gdal.org/programs/gdalwarp.html)
 
 * Clipping / masking
-  * [rioxarray](https://corteva.github.io/rioxarray/stable/examples/clip_geom.html)
+  * [rioxarray](https://vylor.github.io/rioxarray/stable/examples/clip_geom.html)
   * [rasterio](https://rasterio.readthedocs.io/en/latest/topics/masking-by-shapefile.html)
 
 * Resampling / interpolation

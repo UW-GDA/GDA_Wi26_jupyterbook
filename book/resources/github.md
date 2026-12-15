@@ -5,7 +5,7 @@ David Shean
 
 These are a set of loosely organized notes, tips, tricks and gotchas for git and Github resources used during the course.  Additional notes on initial setup and weekly workflow for students and instructors can be found in the Resources.
 
-There are many good resources on git and Github on the web.  See the [01_Shell_Github](../modeules/01_Shell_Github) reading assignment and demo.  
+There are many good resources on git and Github on the web.  See the [01_Github_Python](../modules/01_Github_Python/01_prep.md) reading assignment and demo.  
 
 Additional UW eScience Hackweek resources on initial Github setup and navigation: 
 * https://snowex-hackweek.github.io/website/preliminary/github.html
